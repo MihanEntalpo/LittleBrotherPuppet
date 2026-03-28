@@ -1,0 +1,67 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local SDK / machine-specific config
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Generated captures / reports
+captures/
+output-metadata.json
+
+# APK / AAB / generated packages
+*.apk
+*.ap_
+*.aab
+
+# Dex / Java / Kotlin compiled artifacts
+*.dex
+*.class
+
+# Native / CMake / NDK
+.cxx/
+.externalNativeBuild/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keystores / signing
+*.jks
+*.keystore
+*.pem
+*.p12
+key.properties
+signing.properties
+
+# Firebase / Google services secrets if generated locally
+google-services.json
+firebase-service-account*.json
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# Ktlint / detekt / lint local outputs
+lint/intermediates/
+lint/generated/
+lint/tmp/
+detekt-baseline.xml
+
+# Room / schema outputs if they are NOT intentionally versioned
+# schemas/
+
+# Mac/Linux temp editor files
+*~
+*.swp
+*.swo

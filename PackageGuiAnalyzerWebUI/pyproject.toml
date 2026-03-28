@@ -1,0 +1,36 @@
+[project]
+name = "package-gui-analyzer-webui"
+version = "0.1.0"
+description = "FastAPI service for ingesting AndroidPackageGuiAnalyzer logcat JSONL and browsing snapshots in a web UI."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115,<1.0",
+    "uvicorn[standard]>=0.30,<1.0",
+    "aiosqlite>=0.20,<1.0",
+    "PyYAML>=6.0,<7.0",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=8.0,<9.0",
+    "pytest-asyncio>=0.23,<1.0",
+    "httpx>=0.27,<1.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["package_gui_analyzer_webui*"]
+
+[tool.setuptools.package-data]
+package_gui_analyzer_webui = ["static/*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+pythonpath = ["."]
+markers = [
+    "integration: tests that exercise the dockerized service end-to-end",
+]

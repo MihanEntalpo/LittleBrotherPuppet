@@ -1,0 +1,10 @@
+adb_logcat_command:
+  - adb
+  - logcat
+  - -s
+  - AccessTree
+database_path: /data/package-gui-analyzer-webui.sqlite3
+host: 0.0.0.0
+port: 8181
+snapshot_list_limit: 200
+restart_delay_seconds: 1.0

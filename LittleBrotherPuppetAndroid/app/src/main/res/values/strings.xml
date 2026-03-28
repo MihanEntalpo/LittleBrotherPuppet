@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">LitBro Puppet</string>
+    <string name="accessibility_service_description">Built-in Accessibility scripts runner for selected Android applications.</string>
+    <string name="main_tab_title">Главная</string>
+    <string name="open_accessibility_settings">Открыть настройки Accessibility</string>
+    <string name="home_description">Приложение запускает встроенные сценарии поверх AccessibilityService. На этой странице видна общая статистика по событиям исследуемых приложений и выполненным действиям.</string>
+    <string name="stats_title">Статистика</string>
+    <string name="stats_events">Получено событий</string>
+    <string name="stats_actions">Выполнено действий</string>
+    <string name="stats_last_package">Последний пакет</string>
+    <string name="stats_last_event_type">Последний тип события</string>
+    <string name="stats_last_action">Последнее действие</string>
+    <string name="stats_last_log">Последнее сообщение</string>
+    <string name="stats_last_error">Последняя ошибка</string>
+    <string name="enabled_scripts_title">Текущие сценарии</string>
+    <string name="script_enabled">включён</string>
+    <string name="script_disabled">выключен</string>
+    <string name="script_enabled_label">Включить сценарий</string>
+    <string name="package_name_label">Package name</string>
+    <string name="default_package_template">%1$s: пакет по умолчанию %2$s</string>
+    <string name="script_placeholder_note">Этот сценарий пока не реализован. Вкладка нужна как заготовка под будущую логику.</string>
+    <string name="logcat_title">Отладка через logcat</string>
+    <string name="logcat_description">Для отладки используйте adb logcat -s LittleBrotherPuppet. Сервис пишет понятные сообщения о полученных событиях, распознанных состояниях и выполненных действиях.</string>
+    <string name="script_max_title">Не смотрим каналы в Max</string>
+    <string name="script_max_description">Если на экране Max распознаётся публичный канал по строке с количеством подписчиков и при этом нет поля ввода сообщения, сценарий нажимает на левую кнопку в тулбаре и выходит назад.</string>
+    <string name="script_instagram_title">Не смотрим видео в Instagram</string>
+    <string name="script_instagram_description">Сценарий возвращает из экранов Reels назад на главную ленту Instagram. У него есть общая галка включения и две отдельные подпроверки для обычного и развёрнутого Reels.</string>
+    <string name="instagram_option_return_from_reels_title">Возвращаемся из Reels на главную</string>
+    <string name="instagram_option_return_from_reels_description">Если открыт Reels и видна кнопка Дом, сценарий нажимает Дом и возвращает на главную ленту.</string>
+    <string name="instagram_option_return_from_expanded_title">Возвращаемся из развёрнутого Reels</string>
+    <string name="instagram_option_return_from_expanded_description">Если открыт развёрнутый Reels без кнопки Дом, но с кнопкой добавления комментария, сценарий нажимает Android Back, ждёт появления Дом и затем нажимает Дом.</string>
+</resources>

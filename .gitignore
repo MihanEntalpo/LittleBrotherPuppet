@@ -1,0 +1,33 @@
+.DS_Store
+*.iml
+
+# Android / IDE
+**/.gradle/
+**/.idea/
+**/.kotlin/
+**/build/
+**/captures/
+**/.externalNativeBuild/
+**/.cxx/
+**/local.properties
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/.pytest_cache/
+**/*.egg-info/
+**/venv/
+**/.venv/
+
+# Local runtime data
+*.apk
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.db
+.tmp_*.sqlite3
+.fuse_hidden*
+AndroidPackageGuiAnalyzer/*.bin
+PackageGuiAnalyzerWebUI/config.yaml
+PackageGuiAnalyzerWebUI/data/

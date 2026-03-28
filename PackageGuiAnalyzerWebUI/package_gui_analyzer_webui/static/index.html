@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PackageGuiAnalyzerWebUI</title>
+  <link rel="stylesheet" href="/ui/styles.css">
+</head>
+<body>
+  <div class="page">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1>Snapshots</h1>
+        <button id="refresh-list" type="button">Refresh</button>
+      </div>
+      <div id="snapshot-list" class="snapshot-list"></div>
+    </aside>
+
+    <main class="content">
+      <section class="toolbar">
+        <button id="expand-all" type="button">Expand all</button>
+        <button id="collapse-all" type="button">Collapse all</button>
+        <input id="search-input" type="search" placeholder="Search all node properties">
+      </section>
+      <section id="snapshot-meta" class="snapshot-meta"></section>
+      <section class="inspector-panels">
+        <section class="screen-panel">
+          <div class="panel-heading">Screen Map</div>
+          <div id="screen-map" class="screen-map"></div>
+        </section>
+        <section class="tree-panel">
+          <div class="panel-heading">Node Tree</div>
+          <section id="tree-root" class="tree-root"></section>
+        </section>
+      </section>
+    </main>
+
+    <aside class="settings-panel">
+      <div class="settings-panel-header">
+        <h2>Field Filter</h2>
+      </div>
+      <p class="settings-help">
+        One rule per line. Use <code>-fieldName</code> or nested paths like <code>-boundsInScreen.left</code>.
+        Use <code>-?fieldName</code> to hide a field only when its value is <code>null</code>.
+        Lines starting with <code>#</code> are comments.
+      </p>
+      <textarea id="filter-textarea" class="filter-textarea" spellcheck="false" placeholder="# Hide noisy fields&#10;-rangeInfo&#10;-?text&#10;-boundsInScreen.left"></textarea>
+      <button id="apply-filter" type="button">Apply</button>
+      <div id="filter-status" class="filter-status"></div>
+    </aside>
+  </div>
+
+  <template id="node-template">
+    <details class="node">
+      <summary class="node-summary"></summary>
+      <div class="node-properties"></div>
+      <div class="node-children"></div>
+    </details>
+  </template>
+
+  <script src="/ui/app.js"></script>
+</body>
+</html>
